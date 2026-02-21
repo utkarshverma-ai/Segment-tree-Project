@@ -39,10 +39,9 @@ The project utilizes Segment Tree data structure to achieve optimized query perf
 
 ---
 
-## 🏗 Project Architecture
+## 📂 Project Structure
 
-The system is structured into modular components:
-
+```
 segment-tree-aggregation-handler/
 │
 ├── backend/
@@ -57,10 +56,9 @@ segment-tree-aggregation-handler/
 │   │   └── app.js
 │   │
 │   └── package.json
-
-
-
----
+│
+└── README.md
+```
 
 ## ⚙️ Features Implemented (Current Phase)
 
